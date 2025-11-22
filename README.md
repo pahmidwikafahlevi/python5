@@ -3,7 +3,6 @@
 # nim:312510389
 # kelas:TI.25.C5
 
-# output:<img width="1920" height="1200" alt="Screenshot 2025-11-22 162333" src="https://github.com/user-attachments/assets/fdaf5bdb-6196-4a42-ae11-4b7a0c5740e0" />
 
 
 
@@ -81,3 +80,9 @@ Menu 0 menghentikan loop:
 Terima kasih. Program selesai.
 
 # flowchart
+![Flowchart jpeg](https://github.com/user-attachments/assets/e8acc26b-e0dd-4b38-b22e-a444c1db32ed)
+
+
+# output:<img width="1920" height="1200" alt="Screenshot 2025-11-22 162333" src="https://github.com/user-attachments/assets/fdaf5bdb-6196-4a42-ae11-4b7a0c5740e0" />
+<img width="1920" height="1200" alt="Screenshot 2025-11-22 202557" src="https://github.com/user-attachments/assets/2dae97b1-deb4-4d06-b099-b3fab553da3e" />
+
